@@ -1,0 +1,73 @@
+#logo{ 
+    width: 16%; 
+}
+
+h1 {
+    font-family: "BlowBrush";
+    font-size: 80px;   
+    padding: 20px;
+    width: auto;       
+    color: white;
+}
+
+
+nav {
+    font-family: "BlowBrush";
+    font-size: 28px; 
+    padding: 5px;
+    margin: 10px auto 10px auto;
+    width: 95%;
+    clear: both;
+    border: 1px solid white;   
+    background: white;
+}
+
+nav a {
+    padding: 40px; 
+    height: 40%;
+    margin: 10px auto 10px auto;
+    text-decoration: none;
+}
+
+
+#instagram {
+    width: 40px;
+    height: 40px;
+}
+
+
+section.row{
+    color: white;
+}
+
+
+body {
+    width: 94%;
+    font-family: "Verdana", sans-serif;
+    background: #0a2a66;
+}
+article.conteudo1 {
+    padding: 0;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid white;
+    color: black;
+    background-color: white;
+}
+
+article img{
+    width: 100%;
+}
+
+.topo{
+    clear: both;
+    color: white;
+}
+footer {
+  clear: both;     
+  color: white;
+}
+section.row{
+    color: white;
+}
